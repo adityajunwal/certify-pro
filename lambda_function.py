@@ -9,6 +9,8 @@ from email.mime.text import MIMEText
 from email.mime.application import MIMEApplication
 from reportlab.pdfgen import canvas
 
+import utils.transport
+import utils.session
 # AWS clients
 s3 = boto3.client("s3")
 dynamo = boto3.client("dynamodb", region_name=os.environ["REGION"])
